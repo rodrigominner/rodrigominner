@@ -1,89 +1,58 @@
-<div align="center">
-
 # Rodrigo Almeida Farias
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=Software+Developer+Java;Back-end+%7C+APIs+REST+%7C+System+Integration;Automation+%7C+Applied+AI+%7C+Machine+Learning" alt="Typing SVG" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=Software+Engineer+%7C+Java+%2B+Spring+Boot;Backend+%7C+APIs+REST+%7C+Event-Driven+%7C+AWS;IA+Aplicada+%7C+RAG+%7C+Agentes+%7C+Automa%C3%A7%C3%A3o)](https://git.io/typing-svg)
 
-<br>
-
-<a href="mailto:rodrigozalmeida@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/rodrigoalmeida92" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Rodrigo%20Almeida-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/rodrigobarao" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-rodrigobarao-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-
-
-
-</div>
+[![Email](https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rodrigozalmeida@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Almeida-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoalmeidafarias)
 
 ---
 
-## About Me
+## Sobre mim
 
-Desenvolvedor de Software com experiência no desenvolvimento de soluções corporativas utilizando **Java, Spring Boot, Python e SQL**, com atuação em **automação de processos, integração entre sistemas e evolução contínua de aplicações**.
+Engenheiro de Software **backend** com atuação em **sistemas de missão crítica do setor de navegação aérea** (NAV Brasil) — ambiente regulado, auditável e com tolerância zero a falhas, cultura diretamente aplicável ao **setor financeiro**.
 
-Minha trajetória profissional foi construída em ambientes organizacionais complexos, unindo **visão técnica, entendimento de processos de negócio e foco em eficiência operacional**. Atualmente, aprofundo meus estudos em **Inteligência Artificial e Aprendizado de Máquina**, com especial interesse em **back-end, automação inteligente, arquitetura de software e soluções escaláveis orientadas a valor**.
-
----
-
-## Tech Stack
-
-<h3 align="center">Core Technologies</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,aws,docker,maven,postgres,mysql,mongodb,git,github,jenkins,kafka,angular,html,css,ts,vscode,idea,postman,tensorflow,pytorch,sklearn&perline=8" />
-</p>
-
-<p align="center">
-  <code>APIs REST</code>
-  <code>JPA/Hibernate</code>
-  <code>Microservices</code>
-  <code>CI/CD</code>
-  <code>System Integration</code>
-  <code>LLMs</code>
-  <code>RAG</code>
-  <code>N8N</code>
-  <code>Clean Code</code>
-  <code>SOLID</code>
-</p>
+- 🔧 **Java, Spring Boot, JPA/Hibernate, APIs REST, Python e SQL** no dia a dia
+- ☁️ Soluções em **AWS**, com **Docker, Kafka, CI/CD** e integração entre sistemas
+- 🤖 Pioneiro em **IA aplicada** na empresa: **RAG, agentes (CrewAI), automação de processos (n8n, RPA, low-code)** e engenharia assistida por IA
+- 🎓 Pós-graduando em **Inteligência Artificial e Machine Learning** (PUC Minas) | Pós-graduado em **Tecnologia Java** (UTFPR)
+- 🎯 Foco atual: **arquitetura orientada a eventos, resiliência e observabilidade** — construindo em público os projetos abaixo
 
 ---
 
-## Professional Summary
+## 🚀 Projetos em Destaque
 
-- Desenvolvimento de soluções corporativas com **Java, Spring Boot, Python e SQL**
-- Experiência com **integração entre sistemas**, automação e melhoria contínua
-- Atuação com **APIs REST**, arquitetura back-end e bancos de dados relacionais e não relacionais
-- Vivência com **Docker, Maven, GitHub, Jenkins, Kafka e práticas de CI/CD**
-- Interesse crescente em **IA aplicada, Machine Learning, LLMs e automação inteligente**
-- Perfil orientado a **eficiência operacional, escalabilidade e geração de valor**
+| Projeto | Descrição | Stack | Status |
+|---|---|---|---|
+| **[pix-simulator](https://github.com/rodrigobarao/pix-simulator)** | Simulador de pagamentos instantâneos: microsserviços orientados a eventos, com idempotência, saga e observabilidade | Java 21 · Spring Boot 3 · Kafka · PostgreSQL · Redis · Testcontainers · GitHub Actions · Docker | 🏗️ em construção |
+| **[rag-api](https://github.com/rodrigobarao/rag-api)** | API de busca semântica sobre documentos (RAG): ingestão, embeddings e respostas com LLM | Java/Python · pgvector · LangChain | 📋 planejado |
+| **[lugar-de-fala](https://github.com/rodrigobarao/lugar-de-fala)** | Aplicação web completa, da concepção ao deploy em produção, com engenharia assistida por IA — [🔗 ao vivo](https://app.lugardefala.kgmotr.easypanel.host) | Full-stack · Deploy em VPS (Easypanel) | ✅ em produção |
 
----
-
-## Education
-
-- **Pós-graduação em Inteligência Artificial e Aprendizado de Máquina** — PUC Minas  
-  `2026 - 2027`
-
-- **Pós-graduação em Tecnologia Java** — UTFPR  
-  `2023 - 2024`
-
-- **Bacharelado em Sistemas de Informação** — Universidade Estácio de Sá  
-  `2017 - 2022`
+> 💼 Também desenvolvo sistemas corporativos internos na NAV Brasil, como o **NAVCON** (gestão contratual) e o **SIGA-DOC** (gestão documental oficial) — código privado, arquitetura e aprendizados compartilháveis em entrevista.
 
 ---
 
-## Focus Areas
+## 🛠️ Tech Stack
 
-```text
-Back-end Development
-System Integration
-Process Automation
-Software Architecture
-Applied Artificial Intelligence
-Machine Learning
-Scalable Corporate Solutions
+**Backend & Dados**
+
+![](https://skillicons.dev/icons?i=java,spring,python,postgres,mysql,mongodb,kafka&perline=8)
+
+**Cloud, DevOps & Ferramentas**
+
+![](https://skillicons.dev/icons?i=aws,docker,kubernetes,maven,git,github,githubactions&perline=8)
+
+`APIs REST` `JPA/Hibernate` `Microservices` `Event-Driven Architecture` `CI/CD` `Clean Code` `SOLID` `RAG` `LLMs` `CrewAI` `n8n`
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rodrigobarao&theme=default&hide_border=true)
+
+---
+
+## 🎓 Formação
+
+- **Pós-graduação em Inteligência Artificial e Aprendizado de Máquina** — PUC Minas `2026–2027`
+- **Pós-graduação em Tecnologia Java** — UTFPR `2023–2024`
+- **Bacharelado em Sistemas de Informação** — Estácio `2017–2022`
