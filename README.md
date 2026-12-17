@@ -1,58 +1,56 @@
-# Rodrigo Almeida Farias
+<p align="center">
+  <img src="assets/banner.png" alt="Carta aeronáutica estilizada com as aerovias do Sudeste e do Centro-Oeste do Brasil" width="100%">
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=Software+Engineer+%7C+Java+%2B+Spring+Boot;Backend+%7C+APIs+REST+%7C+Event-Driven+%7C+AWS;IA+Aplicada+%7C+RAG+%7C+Agentes+%7C+Automa%C3%A7%C3%A3o)](https://git.io/typing-svg)
+# Rodrigo Minner
 
+**Engenheiro de Software · Java, Spring Boot e Python · IA aplicada à aviação**
+
+Trabalho há 15 anos com tecnologia na aviação: FAB, DECEA e NAV Brasil. Desenvolvo sistemas web que apoiam a operação da navegação aérea brasileira, dos requisitos à sustentação, e agora estou trazendo IA generativa para esse trabalho.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Minner-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoalmeidafarias)
 [![Email](https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rodrigozalmeida@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Almeida-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoalmeidafarias)
 
----
+## O que eu construo na NAV Brasil
 
-## Sobre mim
+- **Painel Técnico Integrado:** mapa nacional com as 44 localidades da empresa e a meteorologia em tempo real de 45 aeródromos (REDEMET), numa única tela para a Diretoria de Serviços.
+- **Briefing Operacional:** METAR e TAF decodificados graficamente, condições VMC/IMC e NOTAMs geolocalizados para os órgãos TWR, AFIS e APP, integrado à REDEMET e ao AISWEB.
+- **NAVCON:** gestão de contratos, pagamentos e execução orçamentária de mais de R$ 2 milhões por ano. Desenvolvi sozinho.
+- **SIGA-DOC:** gestão documental oficial.
+- **Monitoramento de nobreaks:** 33 equipamentos em 18 localidades, com alerta antes que a falha de energia chegue à operação.
 
-Engenheiro de Software **backend** com atuação em **sistemas de missão crítica do setor de navegação aérea** (NAV Brasil) — ambiente regulado, auditável e com tolerância zero a falhas, cultura diretamente aplicável ao **setor financeiro**.
+Antes, na FAB, criei por iniciativa própria uma plataforma de escalas adotada por 8 organizações militares (mais de 350 militares), com cerca de 99% menos erros manuais.
 
-- 🔧 **Java, Spring Boot, JPA/Hibernate, APIs REST, Python e SQL** no dia a dia
-- ☁️ Soluções em **AWS**, com **Docker, Kafka, CI/CD** e integração entre sistemas
-- 🤖 Pioneiro em **IA aplicada** na empresa: **RAG, agentes (CrewAI), automação de processos (n8n, RPA, low-code)** e engenharia assistida por IA
-- 🎓 Pós-graduando em **Inteligência Artificial e Machine Learning** (PUC Minas) | Pós-graduado em **Tecnologia Java** (UTFPR)
-- 🎯 Foco atual: **arquitetura orientada a eventos, resiliência e observabilidade** — construindo em público os projetos abaixo
+> O código desses sistemas é interno e privado. Sobre a arquitetura e as decisões técnicas, posso falar numa conversa.
 
----
+## Projetos abertos
 
-## 🚀 Projetos em Destaque
+| Projeto | O que é | Status |
+|---|---|---|
+| **[Lugar de Fala](https://lugardefala.online)** | Plataforma de atendimento psicológico online, trilíngue (PT/EN/JP), instalável como app (PWA), com videochamada e agendamento | ✅ no ar |
+| **METAR Claro** | O tempo nos aeroportos brasileiros explicado em português simples: parser de METAR/TAF em Java e explicação com Spring AI | 🛠️ em construção |
 
-| Projeto | Descrição | Stack | Status |
-|---|---|---|---|
-| **[pix-simulator](https://github.com/rodrigobarao/pix-simulator)** | Simulador de pagamentos instantâneos: microsserviços orientados a eventos, com idempotência, saga e observabilidade | Java 21 · Spring Boot 3 · Kafka · PostgreSQL · Redis · Testcontainers · GitHub Actions · Docker | 🏗️ em construção |
-| **[rag-api](https://github.com/rodrigobarao/rag-api)** | API de busca semântica sobre documentos (RAG): ingestão, embeddings e respostas com LLM | Java/Python · pgvector · LangChain | 📋 planejado |
-| **[lugar-de-fala](https://github.com/rodrigobarao/lugar-de-fala)** | Aplicação web completa, da concepção ao deploy em produção, com engenharia assistida por IA — [🔗 ao vivo](https://app.lugardefala.kgmotr.easypanel.host) | Full-stack · Deploy em VPS (Easypanel) | ✅ em produção |
+## Stack
 
-> 💼 Também desenvolvo sistemas corporativos internos na NAV Brasil, como o **NAVCON** (gestão contratual) e o **SIGA-DOC** (gestão documental oficial) — código privado, arquitetura e aprendizados compartilháveis em entrevista.
+**No dia a dia**
 
----
+![](https://skillicons.dev/icons?i=java,spring,python,docker,git,github&perline=8)
 
-## 🛠️ Tech Stack
+`APIs REST` `Microsserviços` `SQL Server` `Power Platform` `Microsoft 365` `SSO`
 
-**Backend & Dados**
+**IA aplicada**
 
-![](https://skillicons.dev/icons?i=java,spring,python,postgres,mysql,mongodb,kafka&perline=8)
+`LLMs` `RAG` `LangChain` `LangGraph` `Spring AI` `Engenharia de prompt` `IA no ciclo de desenvolvimento (Claude Code, Copilot)`
 
-**Cloud, DevOps & Ferramentas**
+**Estudando agora**
 
-![](https://skillicons.dev/icons?i=aws,docker,kubernetes,maven,git,github,githubactions&perline=8)
+`Machine Learning` `Deep Learning` `MLOps` (pós-graduação na PUC Minas)
 
-`APIs REST` `JPA/Hibernate` `Microservices` `Event-Driven Architecture` `CI/CD` `Clean Code` `SOLID` `RAG` `LLMs` `CrewAI` `n8n`
+## Formação e certificações
 
----
+- Pós-graduação em Inteligência Artificial e Aprendizado de Máquina, PUC Minas, 2026–2027
+- Pós-graduação em Tecnologia Java, UTFPR, 2023–2024
+- Bacharelado em Sistemas de Informação, Estácio, 2017–2022
+- Certificações: LangChain e LangGraph (LangChain Academy), Claude Code in Action (Anthropic), Generative AI Fundamentals (Databricks)
 
-## 📊 GitHub Stats
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rodrigobarao&theme=default&hide_border=true)
-
----
-
-## 🎓 Formação
-
-- **Pós-graduação em Inteligência Artificial e Aprendizado de Máquina** — PUC Minas `2026–2027`
-- **Pós-graduação em Tecnologia Java** — UTFPR `2023–2024`
-- **Bacharelado em Sistemas de Informação** — Estácio `2017–2022`
+Niterói, RJ. Aberto a oportunidades como Engenheiro de Software Backend ou de IA; fale comigo pelo [LinkedIn](https://www.linkedin.com/in/rodrigoalmeidafarias).
