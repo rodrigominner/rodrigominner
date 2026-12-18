@@ -23,12 +23,15 @@ Antes, na FAB, criei por iniciativa própria uma plataforma de escalas adotada p
 
 > O código desses sistemas é interno e privado. Sobre a arquitetura e as decisões técnicas, posso falar numa conversa.
 
-## Projetos abertos
+## Projetos
 
 | Projeto | O que é | Status |
 |---|---|---|
 | **[Lugar de Fala](https://lugardefala.online)** | Plataforma de atendimento psicológico online, trilíngue (PT/EN/JP), instalável como app (PWA), com videochamada e agendamento | ✅ no ar |
-| **METAR Claro** | O tempo nos aeroportos brasileiros explicado em português simples: parser de METAR/TAF em Java e explicação com Spring AI | 🛠️ em construção |
+| **Céu Livre** | | 🛠️ em desenvolvimento |
+| **Briefing** | Briefing aeronáutico com dados públicos da REDEMET e do AISWEB: METAR, TAF e NOTAM de cada aeródromo numa tela só | 📋 planejado |
+| **Biruta** | O tempo nos aeroportos brasileiros explicado em português simples: parser de METAR/TAF em Java e explicação com Spring AI | 📋 planejado |
+| **Pouso** | Um projeto sobre viagens | 📋 planejado |
 
 ## Stack
 
