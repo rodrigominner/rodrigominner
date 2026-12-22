@@ -32,7 +32,7 @@ Exemplo para nginx, a adaptar ao ambiente. Só os caminhos do portal são captur
 ```nginx
 location = /                 { root /var/www/portal; try_files /index.html =404; }
 location = /index.html       { root /var/www/portal; }
-location /portal/            { root /var/www/portal; }
+location ^~ /portal/         { root /var/www/portal; }
 ```
 
 Para reverter, remova esses blocos e recarregue o nginx.
