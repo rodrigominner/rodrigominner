@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestão Administrativa | NAV Brasil</title>
+  <meta name="description" content="Os sistemas administrativos da NAV Brasil em um só lugar.">
+  <meta name="theme-color" content="#0057a0">
+  <link rel="icon" href="portal/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="portal/jost.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="portal/portal.css">
+</head>
+<body data-pagina="administrativo">
+  <a class="pular" href="#destaques">Ir para os sistemas</a>
+  <header class="topo">
+    <img src="portal/logo-nav-brasil.png" width="640" height="280" alt="NAV Brasil">
+  </header>
+  <main>
+    <div class="abertura">
+      <div class="abertura-texto">
+        <h1>Gestão<br>Administrativa</h1>
+        <p>Os sistemas administrativos da NAV Brasil em um só lugar.</p>
+      </div>
+    <svg class="arte" viewBox="0 0 1130 460" aria-hidden="true" focusable="false">
+      <defs><linearGradient id="d0" gradientUnits="userSpaceOnUse" x1="250" y1="215" x2="180" y2="241"><stop stop-color="#001a45"/><stop offset="1" stop-color="#003d77"/></linearGradient><linearGradient id="d1" gradientUnits="userSpaceOnUse" x1="507" y1="0" x2="403" y2="38"><stop stop-color="#00476b"/><stop offset="1" stop-color="#0074a6"/></linearGradient><linearGradient id="d2" gradientUnits="userSpaceOnUse" x1="842" y1="460" x2="945" y2="422"><stop stop-color="#435312"/><stop offset="1" stop-color="#6f822a"/></linearGradient></defs>
+      <g stroke="#0099da" stroke-width="3" fill="none"><path d="M248 60L150 330"/><path d="M276 60L178 330"/><path d="M304 60L206 330"/><path d="M834 0L793 112"/><path d="M862 0L821 112"/><path d="M890 0L849 112"/></g>
+      <path class="fita" style="--i:0" fill="url(#d0)" d="M250 215h168L329 460h-168z"/>
+      <path class="fita" style="--i:1" fill="url(#d1)" d="M507 0h168L507 460h-168z"/>
+      <path class="fita" style="--i:2" fill="url(#d2)" d="M794 130h168L842 460h-168z"/>
+      <path class="fita" style="--i:3" fill="#0057a0" d="M250 215h168L507 460h-168z"/>
+      <path class="fita" style="--i:4" fill="#0099da" d="M507 0h168L842 460h-168z"/>
+      <path class="fita" style="--i:5" fill="#97ad3c" d="M980 0h168L1316 460h-168z"/>
+    </svg>
+    </div>
+    <div class="faixa" aria-hidden="true"><svg viewBox="0 0 248 94" fill="#0057a0"><path d="M2 23 11 18q2-1 4 1l28 26q2 3-2 3H15q-3 0-4-3zM18 61h79L77 14q-2-5 2-7l8-6q4-2 7 1l71 59h54q23 1 27 15-3 15-27 16H71q-8 0-19-6-22-9-37-21-4-4 3-4z"/></svg></div>
+    <ul class="portas" id="destaques" aria-label="Sistemas em uso">
+      <li class="porta"><a class="porta-area" href="https://gestao.navbrasil.gov.br/navcon"><span class="porta-nome">NAVCON</span></a></li>
+      <li class="porta"><a class="porta-area" href="https://gestao.navbrasil.gov.br/fundofixo"><span class="porta-nome">Fundo Fixo</span></a></li>
+    </ul>
+    <section class="lista" id="disponiveis" hidden>
+      <h2>Disponíveis</h2>
+      <div class="grupos"></div>
+    </section>
+    <section class="lista" id="planejados" hidden>
+      <h2>Em planejamento</h2>
+      <p>Estes sistemas ainda não têm acesso por este portal. Cada um vira link aqui quando for liberado.</p>
+      <div class="grupos"></div>
+    </section>
+  </main>
+  <footer class="rodape">
+    <p>NAV Brasil</p>
+  </footer>
+  <script src="portal/sistemas.js"></script>
+  <script src="portal/portal.js"></script>
+</body>
+</html>
