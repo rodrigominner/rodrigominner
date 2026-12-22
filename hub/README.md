@@ -9,13 +9,13 @@ Página estática, sem etapa de compilação e sem dependências externas (a fon
 
 ## Ativar um sistema
 
-Em `portal/sistemas.js`, acrescente `url` ao item. Ele sai de "Em planejamento" e vira link em "Disponíveis":
+Em `portal/sistemas.js`, acrescente `url` ao item. Ele sai de "Sistemas em planejamento" e vira link em "Outros sistemas":
 
 ```js
-{ nome: "Projetos", descricao: "Cronogramas, tarefas e entregas", url: "https://..." }
+{ nome: "Projetos", url: "https://..." }
 ```
 
-Para virar botão grande no topo, mova o item para `destaques` (até 3).
+Para virar botão grande no topo, mova o item para `destaques` (até 3) e acrescente uma `descricao` curta.
 
 O `index.html` traz também os dois botões fixos no HTML, para funcionar sem JavaScript. Se o endereço do NAVCON ou do Fundo Fixo mudar, atualize os dois arquivos.
 

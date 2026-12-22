@@ -6,8 +6,8 @@
  *     Sem url, o botão aparece como "Endereço ainda não cadastrado" e não é clicável.
  *
  *   grupos: lista da parte de baixo.
- *     nome, descricao       exibidos como "em planejamento"
- *     url                   ao preencher, o item vira link em "Disponíveis"
+ *     nome    sozinho, aparece em "Sistemas em planejamento"
+ *     url     ao preencher, o item vira link em "Outros sistemas"
  *
  * Aceita apenas endereços https:// ou caminhos iniciados por "/".
  */
@@ -16,12 +16,12 @@ window.PORTAL = {
     destaques: [
       {
         nome: "NAVCON",
-        descricao: "Gestão de contratos, pagamentos e execução orçamentária",
+        descricao: "Gestão de contratos",
         url: "https://gestao.navbrasil.gov.br/navcon"
       },
       {
         nome: "Fundo Fixo",
-        descricao: "Controle do fundo fixo de caixa",
+        descricao: "Controle de caixa",
         url: "https://gestao.navbrasil.gov.br/fundofixo"
       }
     ],
@@ -29,39 +29,39 @@ window.PORTAL = {
       {
         nome: "Gestão",
         itens: [
-          { nome: "Plano de contratações", descricao: "Planejamento anual das contratações" },
-          { nome: "Riscos", descricao: "Registro e tratamento de riscos" },
-          { nome: "Projetos", descricao: "Cronogramas, tarefas e entregas" },
-          { nome: "Viagens", descricao: "Solicitações e prestação de contas" },
-          { nome: "Patrimônio", descricao: "Controle de bens" },
-          { nome: "Estratégia", descricao: "Objetivos e iniciativas estratégicas" },
-          { nome: "Orçamento", descricao: "Planejamento e acompanhamento orçamentário" },
-          { nome: "Almoxarifado", descricao: "Estoque e materiais de consumo" },
-          { nome: "Frota", descricao: "Veículos e uso da frota" },
-          { nome: "Colegiados", descricao: "Reuniões, pautas e deliberações" },
-          { nome: "Pessoas", descricao: "Gestão de pessoas" }
+          { nome: "Plano de contratações" },
+          { nome: "Riscos" },
+          { nome: "Projetos" },
+          { nome: "Viagens" },
+          { nome: "Patrimônio" },
+          { nome: "Estratégia" },
+          { nome: "Orçamento" },
+          { nome: "Almoxarifado" },
+          { nome: "Frota" },
+          { nome: "Colegiados" },
+          { nome: "Pessoas" }
         ]
       },
       {
         nome: "Geral",
         itens: [
-          { nome: "Suporte", descricao: "Abertura e acompanhamento de chamados" },
-          { nome: "PDF", descricao: "Juntar, dividir e converter arquivos PDF" },
-          { nome: "Conhecimento", descricao: "Manuais, guias e procedimentos" },
-          { nome: "Ferramentas", descricao: "Utilitários para o dia a dia" },
-          { nome: "Chat", descricao: "Conversas entre equipes" },
-          { nome: "Inteligência artificial", descricao: "Assistente de IA" }
+          { nome: "Suporte" },
+          { nome: "PDF" },
+          { nome: "Conhecimento" },
+          { nome: "Ferramentas" },
+          { nome: "Chat" },
+          { nome: "Inteligência artificial" }
         ]
       },
       {
         nome: "Governança",
         itens: [
-          { nome: "Integridade", descricao: "Canal de denúncias" },
-          { nome: "Auditoria", descricao: "Controles, evidências e recomendações" },
-          { nome: "Capacitação", descricao: "Cursos e trilhas de aprendizagem" },
-          { nome: "LGPD", descricao: "Proteção de dados pessoais" },
-          { nome: "Normativos", descricao: "Normas e políticas internas" },
-          { nome: "Processo eletrônico", descricao: "Tramitação de processos e documentos" }
+          { nome: "Integridade" },
+          { nome: "Auditoria" },
+          { nome: "Capacitação" },
+          { nome: "LGPD" },
+          { nome: "Normativos" },
+          { nome: "Processo eletrônico" }
         ]
       }
     ]

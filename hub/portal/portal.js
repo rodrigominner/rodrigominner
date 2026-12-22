@@ -41,7 +41,7 @@
         var li = el("li", "item");
         var nome = el(urlValida(s.url) ? "a" : "span", "item-nome", s.nome);
         if (urlValida(s.url)) nome.href = s.url;
-        li.append(nome, el("span", "item-desc", s.descricao));
+        li.append(nome);
         lista.append(li);
       });
       bloco.append(el("h3", "", g.nome), lista);
