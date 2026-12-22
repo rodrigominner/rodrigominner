@@ -9,7 +9,7 @@ Página estática, sem etapa de compilação e sem dependências externas (a fon
 
 ## Ativar um sistema
 
-Em `portal/sistemas.js`, acrescente `url` ao item. Ele sai de "Sistemas em planejamento" e vira link em "Outros sistemas":
+Em `portal/sistemas.js`, acrescente `url` ao item. Ele sai de "Em construção" e vira link em "Outros sistemas":
 
 ```js
 { nome: "Projetos", url: "https://..." }

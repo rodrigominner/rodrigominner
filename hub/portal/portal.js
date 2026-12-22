@@ -50,5 +50,5 @@
     secao.hidden = !alvo.children.length;
   }
   montar("disponiveis", function (s) { return urlValida(s.url); });
-  montar("planejados", function (s) { return !urlValida(s.url); });
+  montar("construcao", function (s) { return !urlValida(s.url); });
 })();

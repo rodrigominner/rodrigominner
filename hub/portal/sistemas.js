@@ -6,7 +6,7 @@
  *     Sem url, o botão aparece como "Endereço ainda não cadastrado" e não é clicável.
  *
  *   grupos: lista da parte de baixo.
- *     nome    sozinho, aparece em "Sistemas em planejamento"
+ *     nome    sozinho, aparece em "Em construção"
  *     url     ao preencher, o item vira link em "Outros sistemas"
  *
  * Aceita apenas endereços https:// ou caminhos iniciados por "/".
