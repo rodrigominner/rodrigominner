@@ -23,6 +23,11 @@ window.PORTAL = {
         nome: "Fundo Fixo",
         descricao: "Controle de caixa",
         url: "https://gestao.navbrasil.gov.br/fundofixo"
+      },
+      {
+        nome: "PDF",
+        descricao: "Ferramentas para PDF",
+        url: "https://pdf.navbrasil.gov.br/"
       }
     ],
     grupos: [
@@ -46,7 +51,6 @@ window.PORTAL = {
         nome: "Geral",
         itens: [
           { nome: "Suporte" },
-          { nome: "PDF" },
           { nome: "Conhecimento" },
           { nome: "Ferramentas" },
           { nome: "Chat" },

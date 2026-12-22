@@ -88,10 +88,10 @@ a.item-nome { color: var(--azul); text-underline-offset: 4px; }
 }
 
 @media (max-width: 860px) {
-  :root { --porta: 150px; --faixa: 48px; --rodape: 72px; }
+  :root { --porta: 124px; --faixa: 48px; --rodape: 72px; }
   .topo { height: 84px; padding-top: 20px; }
   .topo img { width: 104px; }
-  .abertura { display: flex; flex-direction: column; height: calc(100svh - 84px - var(--faixa) - 2 * var(--porta) - 12px - var(--rodape)); min-height: 330px; }
+  .abertura { display: flex; flex-direction: column; height: calc(100svh - 84px - var(--faixa) - 3 * var(--porta) - 24px - var(--rodape)); min-height: 330px; }
   .abertura-texto { height: auto; padding-top: 16px; padding-bottom: 24px; }
   .arte { position: static; flex: 1 1 0; min-height: 0; height: auto; max-width: none; align-self: flex-end; margin-right: var(--margem); }
   .faixa svg { width: 80px; height: 32px; margin-top: -16px; }
